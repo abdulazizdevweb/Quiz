@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kompyuter, HTML, CSS va JavaScript testi</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <script src="/JS/main.js" defer></script>
+</head>
+<body>
+    <main class="app">
+
+        <!-- Boshlash oynasi -->
+        <section id="start-screen" class="card">
+            <h1>Kompyuter, HTML, CSS va JavaScript testi</h1>
+            <p class="lead">20 ta savol: kompyuter savodxonligi, HTML, CSS va JavaScript. Har biriga 4 ta variant (A, B, C, D) beriladi.</p>
+            <ul class="rules">
+                <li>Savolga javob tanlamasdan keyingisiga o'tib bo'lmaydi.</li>
+                <li>To'g'ri yoki noto'g'ri ekani test oxirida ko'rsatiladi.</li>
+                <li>Har bir savolga sarflangan vaqt ham natijada chiqadi.</li>
+                <li>Klaviaturadan A, B, C, D tugmalari va Enter ishlaydi.</li>
+            </ul>
+            <div class="start-form">
+                <label class="field" for="name-input">Ismingiz</label>
+                <input id="name-input" class="input" type="text" maxlength="40" placeholder="Ism va familiyangiz" autocomplete="name">
+                <p id="name-error" class="error" hidden>Testni boshlash uchun ismingizni yozing.</p>
+            </div>
+            <button id="start-btn" class="btn primary" type="button">Testni boshlash</button>
+        </section>
+
+        <!-- Savollar oynasi -->
+        <section id="quiz-screen" class="card" hidden>
+            <div class="quiz-top">
+                <span id="counter">1 / 20</span>
+                <span id="timer">0.0 s</span>
+            </div>
+            <div class="progress" aria-hidden="true">
+                <div id="progress-bar"></div>
+            </div>
+            <h2 id="question"></h2>
+            <div id="options" class="options"></div>
+            <div class="quiz-bottom">
+                <button id="next-btn" class="btn primary" type="button" disabled>Keyingisi</button>
+            </div>
+        </section>
+
+        <!-- Natija oynasi -->
+        <section id="result-screen" class="card" hidden>
+            <h1>Test yakunlandi</h1>
+            <div class="summary">
+                <div class="stat">
+                    <span class="stat-value" id="score">0 / 20</span>
+                    <span class="stat-label">To'g'ri javoblar</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" id="percent">0%</span>
+                    <span class="stat-label">Natija</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" id="total-time">0 s</span>
+                    <span class="stat-label">Umumiy vaqt</span>
+                </div>
+            </div>
+            <p id="verdict" class="lead"></p>
+            <p id="send-status" class="send-status"></p>
+            <button id="retry-btn" class="btn secondary" type="button" hidden>Qayta yuborish</button>
+            <h2>Javoblar tahlili</h2>
+            <ol id="review" class="review"></ol>
+            <button id="restart-btn" class="btn primary" type="button">Qaytadan boshlash</button>
+        </section>
+
+    </main>
+
+</body>
+</html>
